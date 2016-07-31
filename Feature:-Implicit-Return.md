@@ -21,12 +21,12 @@ Option 4 is unlikely, as it is at odds with the design of CoffeeScript. Ashkenas
 
 This has been discussed many times. This is an incomplete list:
 
-- [CoffeeScript Gripes?][1] (CS6 #13)
-- [Remove implicit returns?][2] (CS #2477)
-- [Hate this implicit return statement. Proposal to add returnless function arrow][3] (CS #4210)
-- [!-> define no return function, can you add this new feature?][4] (CS #4173)
-- [Add a "returns" keyword so that code avoiding implicit returns makes more sense.][5] (CS #3081)
-- [Empty returns][6] (CS #2923)
+- [CoffeeScript Gripes?][1]
+- [Remove implicit returns?][2]
+- [Hate this implicit return statement. Proposal to add returnless function arrow][3]
+- [!-> define no return function, can you add this new feature?][4]
+- [Add a "returns" keyword so that code avoiding implicit returns makes more sense.][5]
+- [Empty returns][6]
 
 [1]: https://github.com/coffeescript6/discuss/issues/13
 [2]: https://github.com/jashkenas/coffeescript/issues/2477
