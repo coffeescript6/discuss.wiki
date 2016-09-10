@@ -8,7 +8,7 @@ Parsers:
 
 - [jashkenas/coffeescript](https://github.com/coffeescript6/discuss/wiki/Parser:-jashkenas-Coffeescript) ([github](https://github.com/jashkenas/)) - The Original
 - icedcoffee ([website](http://maxtaco.github.io/coffee-script/)) - Async/Await oriented
-- [coffeescript redux](https://github.com/coffeescript6/discuss/wiki/Parser:-Coffeescript-Redux-(CS2)) (CS2) ([github](https://github.com/michaelficarra/CoffeeScriptRedux)) - An attempt to rewrite from scratch
+- [coffeescript redux](https://github.com/coffeescript6/discuss/wiki/Parser:-Coffeescript-Redux-(CS2)) aka CS2 ([github](https://github.com/michaelficarra/CoffeeScriptRedux)) - An attempt to rewrite from scratch
 - coco ([github](https://github.com/satyr/coco)) - Based on the original parser
 - Others?  Please add variations here.
 
