@@ -6,7 +6,7 @@ This page is the beginning of a eventually comprehensive list of parsers.  The g
 
 Parsers:
 
-- jashkenas/coffeescript ([github](https://github.com/jashkenas/)) - The Original
+- [jashkenas/coffeescript](https://github.com/coffeescript6/discuss/wiki/Parser:-jashkenas-Coffeescript) ([github](https://github.com/jashkenas/)) - The Original
 - icedcoffee ([website](http://maxtaco.github.io/coffee-script/) - Async/Await oriented
 - coffeescript redux (CS2) ([github](https://github.com/michaelficarra/CoffeeScriptRedux)) - An attempt to rewrite from scratch
 - coco ([github](https://github.com/satyr/coco)) - Based on the original parser
