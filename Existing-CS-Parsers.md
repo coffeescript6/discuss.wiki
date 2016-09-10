@@ -14,6 +14,6 @@ Parsers:
 
 and for completeness:
 
-- Decaffeinate ([github](https://github.com/decaffeinate/) - Convert Coffeescript into Javascript
+- Decaffeinate ([github](https://github.com/decaffeinate/)) - Convert Coffeescript into Javascript
  
  
