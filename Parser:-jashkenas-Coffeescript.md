@@ -3,7 +3,7 @@
 A breakdown of the original Coffeescript parser, to help understand and eventually provide a guide to adding to.
 Based on the thread [here](https://github.com/coffeescript6/discuss/issues/25): 
 
-The original Coffeescript Parser
+The original Coffeescript Parser.  This parser is where our current updates for CS6 are going.  While it's not the easiest codebase to work with, it is the current target for our short term goals of getting ES6 Classes and Modules into Coffeescript.
 
 ## Pros
 
@@ -23,7 +23,9 @@ The original Coffeescript Parser
 
 
 ## Parser Details:
-Excerpt from CS [Pull Request](https://github.com/GeoffreyBooth/coffeescript/pull/2#issuecomment-236114725) by JimPanic
+This section will eventually have a better breakdown of all of the pieces, however in the short term you can get a lot of insight from this interaction:
+
+Excerpt from CS [Pull Request](https://github.com/GeoffreyBooth/coffeescript/pull/2#issuecomment-236114725) by JimPanic regarding GeoffreyBooth's integratio of Modules into the CS codebase.  
 
 > # lexer.coffee
 >
