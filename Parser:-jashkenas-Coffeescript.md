@@ -22,10 +22,10 @@ The original Coffeescript Parser
 # Parser Overview 
 
 
-# Parser Details:
+## Parser Details:
 Excerpt from CS [Pull Request](https://github.com/GeoffreyBooth/coffeescript/pull/2#issuecomment-236114725) by JimPanic
 
 
-# ES2013 Compliance:
+## ES2013 Compliance:
 
-# ES2015 compliance:
+## ES2015 compliance:
