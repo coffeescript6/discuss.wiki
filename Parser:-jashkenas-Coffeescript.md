@@ -5,13 +5,13 @@ Based on the thread [here](https://github.com/coffeescript6/discuss/issues/25):
 
 The original Coffeescript Parser
 
-**Pros
+** Pros
 
 - It gets the job done.
 - There’s coffeelint.
 - The "standard" to ensure compatibility with.
 
-**Cons
+** Cons
 
 - Codebase is crufty and convoluted
 - Many pull requests are mired and may never be integrated
