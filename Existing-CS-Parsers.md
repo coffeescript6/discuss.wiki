@@ -10,6 +10,7 @@ Parsers:
 - icedcoffee ([github](https://github.com/maxtaco/))([website](http://maxtaco.github.io/coffee-script/)) - Async/Await oriented, based on jashkenas/coffeescript
 - [coffeescript redux](https://github.com/coffeescript6/discuss/wiki/Parser:-Coffeescript-Redux-(CS2)) aka CS2 ([github](https://github.com/michaelficarra/CoffeeScriptRedux)) - An attempt to rewrite from scratch
 - coco ([github](https://github.com/satyr/coco)) - Based on the original parser
+- decaf ([github](https://github.com/rainforestapp/decaf)) A coffeescript to ES.next transpiler
 - Others?  Please add variations here.
 
 and for completeness:
