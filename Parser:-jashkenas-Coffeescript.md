@@ -1,5 +1,7 @@
 # jashkenas/coffeescript
 ===
+For a great explanation on the parser concepts, you should watch the [video on CS](https://www.youtube.com/watch?v=DspYurD75Ns), it's very informative and gives a great background on the jashkenas parser.
+
 A breakdown of the original Coffeescript parser, to help understand and eventually provide a guide to adding to.
 Based on the thread [here](https://github.com/coffeescript6/discuss/issues/25): 
 
