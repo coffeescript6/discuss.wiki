@@ -35,7 +35,7 @@ There is also a practical example from the conversation [here](https://github.co
 ## Parser Details:
 This section will eventually have a better breakdown of all of the pieces, however in the short term you can get a lot of insight from this interaction:
 
-Excerpt from CS [Pull Request](https://github.com/GeoffreyBooth/coffeescript/pull/2#issuecomment-236114725) by JimPanic regarding GeoffreyBooth's integratio of Modules into the CS codebase.  
+Excerpt from CS [Pull Request](https://github.com/GeoffreyBooth/coffeescript/pull/2#issuecomment-236114725) by JimPanic regarding GeoffreyBooth's integration of Modules into the CS codebase.  
 
 > # lexer.coffee
 >
