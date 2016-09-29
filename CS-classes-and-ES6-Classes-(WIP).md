@@ -28,7 +28,8 @@ var A,
         // Set any non JS functions and properties to the child
         if (hasProp.call(parent, key)) child[key] = parent[key]; 
       } 
-      // Establish prototype link, and correctly assign the constructor property for all instances of the child
+      // Establish prototype link, and correctly assign the constructor property 
+      // for all instances of the child
       function ctor() { 
         this.constructor = child; 
       } 
