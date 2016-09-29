@@ -5,7 +5,7 @@ One of the breaking changes that resulted from ES6 is the creation of the `class
 
 In reality CS expands on the ES native object `{}` by adding member functions and member variables as prototype members of the object.   
 
-Part of this is how ES deals with the `new` keyword.  "using new with a constructor that returns an object will evaluate to the returned object, whereas returning any non-object will evaluate to the new instance." (From [https://github.com/jashkenas/coffeescript/issues/4233#issuecomment-226352724]() this post)
+Part of this is how ES deals with the `new` keyword.  "using new with a constructor that returns an object will evaluate to the returned object, whereas returning any non-object will evaluate to the new instance." (From [this post](https://github.com/jashkenas/coffeescript/issues/4233#issuecomment-226352724))
 
 Basic CS Classes:
 
