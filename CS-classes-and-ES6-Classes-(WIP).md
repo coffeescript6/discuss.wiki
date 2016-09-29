@@ -84,6 +84,7 @@ B = (function(superClass) {
 * new
 * extends
 * constructor
+* static
 * super
 * const
 * \_\_proto\_\_
