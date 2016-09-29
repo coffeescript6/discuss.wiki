@@ -100,3 +100,6 @@ ES6 classes allow only functions and methods, and don't support the notion of in
 ES6 uses the new [Symbol primary type](https://hacks.mozilla.org/2015/06/es6-in-depth-symbols/) to evaluate `instanceof` : 
 
 > __Making instanceof extensible.__ In ES6, the expression `object instanceof constructor` is specified as a method of the constructor: `constructor[Symbol.hasInstance](object)`. This means it is extensible.
+
+
+ES6 Class methods are [not enumerable](https://hacks.mozilla.org/2015/07/es6-in-depth-classes/)
