@@ -77,4 +77,4 @@ B = (function(superClass) {
 * new
 * extends
 * const
-* __proto__
+* \_\_proto\_\_
