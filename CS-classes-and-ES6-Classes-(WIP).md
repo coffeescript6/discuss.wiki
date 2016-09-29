@@ -64,13 +64,17 @@ B = (function(superClass) {
 
 
 ## CS Class Keywords/Sugar
-class
-new
-extends
-constructor
-@ (this)
+
+* class
+* new
+* extends
+* constructor
+* @ (this)
 
 ## ES6 Class Keywords
-class
-new
-extends
+
+* class
+* new
+* extends
+* const
+* __proto__
