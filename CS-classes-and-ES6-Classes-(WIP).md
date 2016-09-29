@@ -91,4 +91,6 @@ ES6 doesn't do class hoisting: in other words definitions of a class must occur 
 ES6 can have a class definition: `class Example {}` or named and unnamed class statements: `var ex = class Example {}` and `var ex = class {}`
 
 Definitions inside a class are run as if the `strict` keyword is in effect.
+
+ES6 classes allow only functions and methods, and don't support the notion of inline code within the class.  CoffeeScript allows declaration of variables and random execution in the class definition. 
   
