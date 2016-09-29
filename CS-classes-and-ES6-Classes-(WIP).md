@@ -94,3 +94,6 @@ Definitions inside a class are run as if the `strict` keyword is in effect.
 
 ES6 classes allow only functions and methods, and don't support the notion of inline code within the class.  CoffeeScript allows declaration of variables and random execution in the class definition. 
   
+ES6 uses the new [Symbol primary type](https://hacks.mozilla.org/2015/06/es6-in-depth-symbols/) to evaluate `instanceof` : 
+
+> __Making instanceof extensible.__ In ES6, the expression `object instanceof constructor` is specified as a method of the constructor: `constructor[Symbol.hasInstance](object)`. This means it is extensible.
