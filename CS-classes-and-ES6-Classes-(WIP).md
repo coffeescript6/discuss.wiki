@@ -1,6 +1,7 @@
 One of the breaking changes that resulted from ES6 is the creation of the `class` keyword.  While there are quite a few shared idioms in the ES6 version, there are quite a few incompatibilities which have to be dealt with, especially since these features already existed in CS.
 
 [Here is a reference on ES6 classes](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes)
+
 [Here is a reference on CS classes](https://www.jimmycuadra.com/posts/coffeescript-classes-under-the-hood/)
 
 In reality CS expands on the ES native object `{}` by adding member functions and member variables as prototype members of the object.   
