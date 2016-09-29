@@ -76,5 +76,12 @@ B = (function(superClass) {
 * class
 * new
 * extends
+* constructor
 * const
 * \_\_proto\_\_
+
+#Oddities of ES6
+ES6 doesn't do class hoisting: in other words definitions of a class must occur before they are called/created.
+
+ES6 can have a class definition: `class Example {}` or named and unnamed class statements: `var ex = class Example {}` and `var ex = class {}`
+  
