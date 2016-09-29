@@ -68,6 +68,7 @@ B = (function(superClass) {
 * class
 * new
 * extends
+* super
 * constructor
 * @ (this)
 
@@ -77,6 +78,7 @@ B = (function(superClass) {
 * new
 * extends
 * constructor
+* super
 * const
 * \_\_proto\_\_
 
@@ -84,4 +86,6 @@ B = (function(superClass) {
 ES6 doesn't do class hoisting: in other words definitions of a class must occur before they are called/created.
 
 ES6 can have a class definition: `class Example {}` or named and unnamed class statements: `var ex = class Example {}` and `var ex = class {}`
+
+Definitions inside a class are run as if the `strict` keyword is in effect.
   
