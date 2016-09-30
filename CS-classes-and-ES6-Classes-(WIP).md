@@ -20,8 +20,8 @@ class B extends class A
 
 Which results in the following JS currently:
 ```
-// Hoist our variables and a function to 'extend' one object 
-// by another by setting the child object's member prototypes from one object to another.
+// Hoist our variables and a function to 'extend' one object by another
+// by setting the child object's member prototypes from one object to another.
 // The 'extend' function is only included if the `extend` keyword is used. 
 var A,  
     B,
