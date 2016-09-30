@@ -67,6 +67,37 @@ B = (function(superClass) {
 })());
 ```
 
+The equivelent CS6 -> ES6 code would be:
+
+```
+# Coffeescript
+class A
+
+class B extends A
+```
+
+transforms into:
+
+```
+// ES6
+class A {};
+
+class B extends A {}; 
+```
+
+## How ES6 changes from the original CS classes
+
+* Addition of several keyword, such as `static` and `get/set`.
+* How class inheritance is inferred (ES6 now uses Symbols for inheritance chains)
+* Usage rules for `super`
+* Inline statements within a class definition are not directly supported.
+
+## ES6 Documentation
+
+[Here is a reference on ES6 classes](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes)
+
+A Great [ES6 Class](https://googlechrome.github.io/samples/classes-es6/index.html) example.
+
 
 
 ## CS Class Keywords/Sugar
