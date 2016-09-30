@@ -137,3 +137,5 @@ ES6 uses the new [Symbol primary type](https://hacks.mozilla.org/2015/06/es6-in-
 ES6 Class methods are [not enumerable](https://hacks.mozilla.org/2015/07/es6-in-depth-classes/)
 
 In ES6 the `super` keyword can only be called once in the constructor. In derived classes, `super()` must be called before you can use `this`. Leaving this out will cause a reference error.
+
+ES6 class prototype.constructor can't be changed. For instance the `MyClass.prototype.constructor` property is non-writeable, non-enumerable, and non-configurable
