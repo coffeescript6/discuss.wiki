@@ -43,6 +43,7 @@ var A,
     // Shortcut function
     hasProp = {}.hasOwnProperty;
 
+// Wrap this new function in a closure (and call it) to set our internal state
 A = (function() {
   function A() {}
 
@@ -50,6 +51,7 @@ A = (function() {
 
 })();
 
+// Wrap this new function in a closure (and call it) to set our internal state
 B = (function(superClass) {
   extend(B, superClass);
 
