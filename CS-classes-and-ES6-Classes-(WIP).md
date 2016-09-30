@@ -94,10 +94,9 @@ class B extends A {};
 
 ## ES6 Documentation
 
-[Here is a reference on ES6 classes](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes)
-
-A Great [ES6 Class](https://googlechrome.github.io/samples/classes-es6/index.html) example.
-
+* [Here is a reference on ES6 classes](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes)
+* Mozilla [ES6 classes in depth](https://hacks.mozilla.org/2015/07/es6-in-depth-classes/)
+* A Great [ES6 Class](https://googlechrome.github.io/samples/classes-es6/index.html) example.
 
 
 ## CS Class Keywords/Sugar
