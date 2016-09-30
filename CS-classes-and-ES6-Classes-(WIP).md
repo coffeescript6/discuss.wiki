@@ -4,7 +4,7 @@ One of the breaking changes that resulted from ES6 is the creation of the `class
 
 [Here is a reference on CS classes](https://www.jimmycuadra.com/posts/coffeescript-classes-under-the-hood/)
 
-In reality CS expands on the ES native object `{}` by adding member functions and member variables as prototype members of the object.   
+In reality CS expands on the ES native function by adding member functions and member variables as prototype members of the function.   
 
 Part of this is how ES deals with the `new` keyword (From [this post](https://github.com/jashkenas/coffeescript/issues/4233#issuecomment-226352724))
 :   
