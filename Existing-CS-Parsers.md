@@ -17,3 +17,4 @@ and for completeness:
 
 - Decaffeinate ([github](https://github.com/decaffeinate/)) - Convert Coffeescript into Javascript
 - Acorn ([github](https://github.com/ternjs/acorn)) - The parser behind Babel, ES5+ to ES3 parser
+- Esprima ([github](https://github.com/jquery/esprima)) - A new JS-Parser
