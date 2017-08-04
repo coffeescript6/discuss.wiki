@@ -6,7 +6,7 @@ CoffeeScript 2 could not have been possible without the generous contributions o
 * [Async/await](https://github.com/jashkenas/coffeescript/pull/3757), thanks to [@GabrielRatener](https://github.com/GabrielRatener).
 * [JSX](https://github.com/jashkenas/coffeescript/pull/4551) is now supported ([docs](http://coffeescript.org/v2/#jsx)), thanks to @xixixao
 * [Object rest/spread properties](https://github.com/jashkenas/coffeescript/pull/4493) are now supported ([docs](http://coffeescript.org/v2/#splats)), thanks to @zdenko and @connec
-* [Line comments are now output, and block comments are now allowed anywhere](https://github.com/jashkenas/coffeescript/pull/4572), enabling (static type annotations)[http://coffeescript.org/v2/#type-annotations], thanks to [@GeoffreyBooth](https://github.com/GeoffreyBooth)
+* [Line comments are now output, and block comments are now allowed anywhere](https://github.com/jashkenas/coffeescript/pull/4572), enabling [static type annotations](http://coffeescript.org/v2/#type-annotations), thanks to [@GeoffreyBooth](https://github.com/GeoffreyBooth)
 * [Triple-backtick operator and escaped backticks in embedded JavaScript](https://github.com/jashkenas/coffeescript/pull/4357), thanks to [@GeoffreyBooth](https://github.com/GeoffreyBooth).
 * [Interpolated strings](https://github.com/jashkenas/coffeescript/pull/4365) output as template literals (ES2015 backtick syntax), thanks to [@greghuc](https://github.com/greghuc).
 * [Arrow functions, function default parameters and function rest parameters](https://github.com/jashkenas/coffeescript/pull/4311) output using ES2015 syntax, thanks to [@GeoffreyBooth](https://github.com/GeoffreyBooth).
